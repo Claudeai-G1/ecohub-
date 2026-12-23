@@ -1,4 +1,9 @@
-*.ts linguist-language=JavaScript
+README.md
+package.json
+next.config.mjs
+.gitignore
+.env.example
+tsconfig.json*.ts linguist-language=JavaScript
 *.tsx linguist-language=JavaScript
 *.js linguist-detectable=true
 *.jsx linguist-detectable=true
