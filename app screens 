@@ -1,0 +1,10 @@
+app/_layout.tsx
+app/index.tsx
+app/(auth)/_layout.tsx
+app/(auth)/login.tsx
+app/(tabs)/_layout.tsx
+app/(tabs)/home.tsx
+app/(tabs)/clubs.tsx
+app/(tabs)/quiz.tsx
+app/(tabs)/publications.tsx
+app/(tabs)/events.tsx
