@@ -1,1 +1,12 @@
-ecohub-mobilerepo
+# Force TypeScript files to count as JavaScript
+*.ts linguist-language=JavaScript
+*.tsx linguist-language=JavaScript
+
+# Include JS files
+*.js linguist-detectable=true
+*.jsx linguist-detectable=true
+
+# Hide other languages from the stats
+*.json linguist-detectable=false
+*.css linguist-detectable=false
+*.html linguist-detectable=falseecohub-mobilerepo
